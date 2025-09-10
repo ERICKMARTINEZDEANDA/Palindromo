@@ -60,13 +60,16 @@ def menu():
 			
 		case _ :
 			print("Error, intenta de nuevo")
+			print("")
 			menu()
 
 i=0
 while i == 0:
 	frase  = input("Escribe una frase: ")
 	menu()
+	print("")
 	
+
 
 
 
